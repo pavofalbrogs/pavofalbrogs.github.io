@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R星吃瓜网主题大赛_游戏内幕创作大赛_玩家爆料投稿平台</title>
+<meta name="description" content="R星吃瓜网主题大赛是面向玩家的游戏内幕爆料创作赛事，汇聚爆料投稿、主题赛程、评审规则与获奖名单，欢迎参与吃瓜创作。">
+<meta name="keywords" content="R星吃瓜网,主题大赛,爆料投稿,玩家创作,游戏内幕">
+<meta name="author" content="R星吃瓜网">
+<meta name="theme-color" content="#1d2b4f">
+<link rel="canonical" href="https://www.rxchigua.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="R星吃瓜网主题大赛_游戏内幕创作大赛_玩家爆料投稿平台">
+<meta property="og:description" content="R星吃瓜网主题大赛汇聚爆料投稿、赛程安排、评审规则与获奖名单，欢迎每一位玩家讲述自己的故事。">
+<meta property="og:image" content="https://picsum.photos/seed/rxchigua-og/1200/630">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "R星吃瓜网",
+  "url": "https://www.rxchigua.com/",
+  "logo": "https://picsum.photos/seed/rxchigua-logo/200/200",
+  "description": "R星吃瓜网是一个聚焦游戏内幕与玩家故事的创作社区，长期举办主题大赛与爆料投稿活动。",
+  "sameAs": ["https://www.rxchigua.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "R星吃瓜网",
+  "url": "https://www.rxchigua.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.rxchigua.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#141b2e;
+  --ink-2:#1d2b4f;
+  --brand:#e2574c;
+  --brand-soft:#ffe9e5;
+  --gold:#f2b13c;
+  --teal:#2c8f86;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --line:#d9e0ee;
+  --muted:#5a6785;
+  --shadow:0 10px 30px rgba(20,27,46,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(.95rem,1.05vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(20,27,46,.94);
+  backdrop-filter:blur(10px);
+  color:#eef2fb;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;letter-spacing:.5px}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--gold));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(226,87,76,.4)
+}
+.logo small{display:block;font-size:.62rem;font-weight:400;color:#a9b6d6;letter-spacing:2px}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.3);
+  color:#fff;border-radius:10px;padding:.45rem .7rem;
+}
+.nav-list{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-list a{
+  display:block;padding:.5rem .85rem;border-radius:10px;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+.nav-cta{
+  background:var(--brand);padding:.55rem 1.1rem;border-radius:999px;font-weight:700;color:#fff;
+  transition:transform .2s,background .2s;
+}
+.nav-cta:hover{background:#c8463c;transform:translateY(-2px)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 15% -10%,rgba(226,87,76,.45),transparent 60%),
+    radial-gradient(900px 480px at 85% 10%,rgba(44,143,134,.45),transparent 60%),
+    linear-gradient(160deg,#141b2e 0%,#1d2b4f 55%,#12203a 100%);
+  padding:5.5rem 0 6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);
+  background-size:26px 26px;pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(242,177,60,.16);border:1px solid rgba(242,177,60,.5);
+  color:#ffd98a;padding:.3rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;
+}
+.hero h1{
+  font-size:clamp(2rem,4.4vw,3.3rem);line-height:1.25;margin:.9rem 0 1rem;letter-spacing:-.5px;
+}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{color:#c8d3ea;max-width:44rem;margin:0 0 1.7rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-block;padding:.8rem 1.6rem;border-radius:999px;font-weight:700;
+  transition:transform .18s,box-shadow .18s,background .18s;border:1px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 12px 26px rgba(226,87,76,.35)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 18px 34px rgba(226,87,76,.45)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;border-top:1px solid rgba(255,255,255,.14);padding-top:1.3rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--gold);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#a9b6d6}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:22px;padding:1.1rem;backdrop-filter:blur(6px);
+  box-shadow:0 24px 50px rgba(0,0,0,.35);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.84rem;color:#c8d3ea;padding:.7rem .3rem .2rem}
+
+/* sections */
+section{padding:clamp(3rem,6vw,5rem) 0}
+.section-head{max-width:56rem;margin-bottom:2.2rem}
+.eyebrow{color:var(--brand);font-weight:800;letter-spacing:2px;font-size:.78rem;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2.15rem);margin:.4rem 0 .7rem;line-height:1.3}
+.section-head p{color:var(--muted);margin:0}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.about-text p{color:#37415c;margin-top:0}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.tick-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.tick-list li{position:relative;padding-left:1.9rem;color:#37415c}
+.tick-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.3rem;height:1.3rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand);font-size:.78rem;font-weight:900;
+  display:grid;place-items:center;
+}
+
+/* tracks */
+.tracks{background:linear-gradient(180deg,#ffffff,#eef2fa)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 4px 14px rgba(20,27,46,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#ffc9c2}
+.card .ico{
+  width:2.8rem;height:2.8rem;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.25rem;font-weight:900;
+}
+.card h3{margin:.2rem 0 0;font-size:1.12rem}
+.card p{margin:0;color:var(--muted);font-size:.93rem}
+.card .meta{margin-top:auto;font-size:.8rem;color:var(--teal);font-weight:700}
+
+/* schedule */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  display:grid;grid-template-columns:9rem 1fr;gap:1.2rem;background:#fff;
+  border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:12px;padding:1.1rem 1.3rem;
+  transition:border-color .2s,background .2s,transform .2s;
+}
+.tl-item:hover{border-left-color:var(--gold);transform:translateX(4px)}
+.tl-date{font-weight:800;color:var(--ink-2)}
+.tl-date small{display:block;font-weight:500;color:var(--muted);font-size:.78rem}
+.tl-body h3{margin:0 0 .25rem;font-size:1.05rem}
+.tl-body p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* filter + cards (works) */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--ink-2);border-color:var(--ink-2);color:#fff}
+.search-box{position:relative;margin-left:auto}
+.search-box input{
+  width:clamp(11rem,26vw,18rem);padding:.5rem .9rem .5rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.9rem;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(226,87,76,.15)}
+.search-box::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.05rem}
+.works-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe6f5}
+.work-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work:hover .work-thumb img{transform:scale(1.06)}
+.work-tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(20,27,46,.82);color:#fff;
+  font-size:.74rem;padding:.18rem .65rem;border-radius:999px;letter-spacing:.5px;
+}
+.work-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{margin:0;font-size:1.05rem;line-height:1.45}
+.work-body p{margin:0;color:var(--muted);font-size:.89rem;flex:1}
+.work-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  border-top:1px dashed var(--line);padding-top:.75rem;margin-top:.3rem;
+}
+.author{display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--muted)}
+.avatar{
+  width:1.9rem;height:1.9rem;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--teal),var(--ink-2));color:#fff;font-size:.75rem;font-weight:800;
+}
+.acts{display:flex;gap:.35rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.24rem .65rem;font-size:.8rem;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.28rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.act.liked{border-color:var(--brand);color:#fff;background:var(--brand)}
+.act.saved{border-color:var(--gold);color:#7a5200;background:#fff5e0}
+.empty-note{display:none;background:#fff;border:1px dashed var(--line);border-radius:12px;padding:1.4rem;color:var(--muted);text-align:center}
+
+/* judging */
+.judge{background:linear-gradient(180deg,#1d2b4f,#141b2e);color:#dbe4f6}
+.judge .section-head h2{color:#fff}
+.judge .section-head p{color:#a9b6d6}
+.judge-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.4rem}
+.judge-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:var(--radius);padding:1.5rem;transition:background .2s,transform .2s;
+}
+.judge-card:hover{background:rgba(255,255,255,.12);transform:translateY(-4px)}
+.judge-card h3{margin:.4rem 0;color:#fff;font-size:1.05rem}
+.judge-card p{margin:0;color:#b8c5e0;font-size:.9rem}
+.judge-score{color:var(--gold);font-weight:800;font-size:.85rem;letter-spacing:1px}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:60rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-weight:700;color:var(--ink-2);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--brand);transition:transform .2s;line-height:1}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.93rem}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.news:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-body{padding:1.1rem}
+.news-body time{font-size:.78rem;color:var(--teal);font-weight:700}
+.news-body h3{margin:.35rem 0 .45rem;font-size:1.02rem;line-height:1.45}
+.news-body p{margin:0;color:var(--muted);font-size:.88rem}
+
+/* join */
+.join{
+  background:linear-gradient(135deg,#ffe9e5,#fff6e8);
+  border-radius:24px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  border:1px solid #ffd6cd;
+}
+.join h2{margin-top:0;font-size:clamp(1.4rem,2.6vw,2rem)}
+.join p{color:#5a6785;max-width:44rem;margin:0 auto 1.5rem}
+.join-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+
+/* footer */
+.site-footer{background:var(--ink);color:#a9b6d6;padding:3rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:1px}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a:hover{color:var(--gold)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#7f8db0;
+}
+.footer-brand p{max-width:26rem;margin:.5rem 0 0;line-height:1.9}
+
+/* toast + back to top */
+#toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:var(--ink-2);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  box-shadow:0 12px 28px rgba(20,27,46,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;font-size:.88rem;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--ink-2);color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(20,27,46,.3);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-4px);background:var(--brand)}
+
+/* modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,27,46,.6);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:32rem;width:100%;padding:1.8rem;
+  box-shadow:0 30px 60px rgba(0,0,0,.35);position:relative;
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--muted);font-size:.92rem}
+.modal-close{
+  position:absolute;right:.9rem;top:.9rem;border:0;background:var(--paper);border-radius:50%;
+  width:2rem;height:2rem;font-size:1rem;color:var(--ink-2);
+}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin:.9rem 0 .3rem;color:var(--ink-2)}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.9rem;
+  font-family:inherit;color:var(--ink);
+}
+.modal textarea{min-height:6rem;resize:vertical}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(226,87,76,.15)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .about-grid{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#141b2e;border-top:1px solid rgba(255,255,255,.1);
+    padding:.7rem;box-shadow:0 18px 30px rgba(0,0,0,.35);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.75rem .9rem}
+  .nav-cta{text-align:center;margin-top:.3rem}
+  .header-inner{position:relative}
+  .hero{padding:3.6rem 0 4rem}
+  .tl-item{grid-template-columns:1fr;gap:.5rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .site-footer{padding-top:2.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="R星吃瓜网 首页">
+      <span class="logo-mark" aria-hidden="true">吃</span>
+      <span>R星吃瓜网<small>主题大赛 · 玩家创作</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">关于大赛</a></li>
+        <li><a href="#tracks">创作赛道</a></li>
+        <li><a href="#schedule">赛程安排</a></li>
+        <li><a href="#works">作品展示</a></li>
+        <li><a href="#judge">评审规则</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#join">立即投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">🎮 第六届 · 2026 年度赛季进行中</span>
+      <h1>R星吃瓜网<em>主题大赛</em><br>让每一段游戏故事被看见</h1>
+      <p class="lead">R星吃瓜网主题大赛是一场长期开放的玩家创作赛事：把你在游戏内外的所见所闻，写成有细节、有温度的爆料与故事。无论你是喜欢整理消息的观察者，还是擅长叙事的老玩家，这里都为你留出了舞台。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#join">我要投稿</a>
+        <a class="btn btn-ghost" href="#works">先看作品</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>12,480</strong><span>累计投稿作品</span></div>
+        <div><strong>3,216</strong><span>在线创作者</span></div>
+        <div><strong>48</strong><span>赛季主题赛道</span></div>
+        <div><strong>26 万</strong><span>赛季互动点赞</span></div>
+      </div>
+    </div>
+    <figure class="hero-card" style="margin:0">
+      <img src="https://picsum.photos/seed/rxchigua-hero/900/675" alt="R星吃瓜网主题大赛玩家现场交流与创作讨论场景" width="900" height="675" loading="lazy">
+      <figcaption>主题大赛线下交流现场：创作者围绕游戏内幕话题展开圆桌讨论。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">About The Contest</div>
+      <h2>关于 R星吃瓜网主题大赛</h2>
+      <p>我们相信，游戏世界里最耐读的内容，往往来自玩家自己整理的第一手材料与当下的真实感受。</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>R星吃瓜网主题大赛自创办以来，始终把「有据可依、有情可感」作为内容底线。我们不鼓励编造与夸大，而是希望每一篇参赛作品都能交代清楚信息来源、时间节点与个人判断，让读者看完之后，对事件本来的样子多一份了解。</p>
+        <p>大赛采用赛季制，每个赛季围绕一个明确的主题展开。赛季内你可以在任意时间提交作品，也可以通过导航栏的投稿入口提交选题预约。评审团由站内编辑、资深玩家与内容审核志愿者共同组成，每份作品至少经过两位评审独立打分，再由复核组确认结果。</p>
+        <ul class="tick-list">
+          <li>参赛完全免费，作品版权归作者本人所有。</li>
+          <li>每赛季设立主题大奖、最佳叙事、最佳整理与新人鼓励四个奖项类别。</li>
+          <li>优质作品将进入首页推荐位，并获得赛事专题页面的长期展示机会。</li>
+          <li>所有涉及人物、机构与商业信息的内容，均需通过事实核查环节后再发布。</li>
+        </ul>
+      </div>
+      <div class="about-media">
+        <img src="https://picsum.photos/seed/rxchigua-about/800/640" alt="创作者在 R星吃瓜网主题大赛工作台整理素材与撰写稿件" width="800" height="640" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tracks" id="tracks">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Creative Tracks</div>
+      <h2>四条创作赛道，找到适合你的表达方式</h2>
+      <p>同一个主题，可以有不同的入口。选择你最擅长的形式，把内容做得更完整。</p>
+    </div>
+    <div class="card-grid">
+      <article class="card">
+        <div class="ico" aria-hidden="true">爆</div>
+        <h3>内幕爆料</h3>
+        <p>围绕游戏开发、版本更新、运营动态等话题，整理有出处、有时间线的观察笔记。要求信息可追溯，观点与事实分开陈述。</p>
+        <span class="meta">适合：信息整理型作者</span>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">事</div>
+        <h3>玩家故事</h3>
+        <p>把你在游戏中遇到的人、经历的事写成完整叙事。我们更看重细节的真实感与情绪的克制表达，而不是标题的冲击力。</p>
+        <span class="meta">适合：叙事型作者</span>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">评</div>
+        <h3>深度点评</h3>
+        <p>针对某个版本、某段剧情或某项设计给出你的分析。允许立场鲜明，但需要给出推理过程，避免人身攻击与情绪化贴标签。</p>
+        <span class="meta">适合：评论型作者</span>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">新</div>
+        <h3>新人试稿</h3>
+        <p>第一次投稿的玩家可以从这里开始。篇幅不设下限，编辑会给出一次免费的修改建议，帮助你把第一篇作品完整发出来。</p>
+        <span class="meta">适合：首次投稿作者</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="schedule">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Schedule</div>
+      <h2>2026 年度赛季赛程安排</h2>
+      <p>每个阶段节点都会提前公示，具体时间以站内公告为准，逾期提交将顺延至下一赛季评审。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-date">12 月 1 日<small>赛季开启</small></div>
+        <div class="tl-body">
+          <h3>主题发布与投稿通道开放</h3>
+          <p>公布本赛季主题关键词、赛道说明与资料提交清单，投稿入口同步开放，创作者可随时提交或修改已投稿件。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">12 月 18 日<small>选题预约截止</small></div>
+        <div class="tl-body">
+          <h3>热门选题预约结束</h3>
+          <p>同一时段内，同一热门事件最多接受三位作者预约，避免选题重复，保证赛季内容的多样性。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">1 月 10 日<small>初评审阅</small></div>
+        <div class="tl-body">
+          <h3>初审与事实核查</h3>
+          <p>编辑团队对全部稿件进行来源核查与格式校对，需要补充材料时会通过站内私信联系作者。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">1 月 25 日<small>公众投票</small></div>
+        <div class="tl-body">
+          <h3>入围作品开放互动</h3>
+          <p>入围作品进入展示页，读者可以点赞、收藏与留言，公众互动数据将作为终审的参考指标之一。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">2 月 8 日<small>结果公示</small></div>
+        <div class="tl-body">
+          <h3>获奖名单发布与作品归档</h3>
+          <p>公布四个奖项类别的最终名单，获奖作品进入赛季专题归档页面，长期保留可读与检索。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="works" style="background:#fff">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Selected Works</div>
+      <h2>本赛季精选入围作品</h2>
+      <p>点击标签筛选赛道，或直接搜索标题与关键词，看看其他创作者是怎么讲故事的。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="作品筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="爆料" aria-pressed="false">内幕爆料</button>
+      <button class="chip" data-filter="故事" aria-pressed="false">玩家故事</button>
+      <button class="chip" data-filter="点评" aria-pressed="false">深度点评</button>
+      <div class="search-box">
+        <input type="search" id="workSearch" placeholder="搜索作品标题或作者…" aria-label="搜索入围作品">
+      </div>
+    </div>
+
+    <div class="works-grid" id="worksGrid">
+      <article class="work" data-cat="爆料" data-title="版本更新前的三周内部测试记录">
+        <div class="work-thumb">
+          <img src="https://picsum.photos/seed/rxchigua-w1/640/400" alt="玩家整理的游戏版本更新测试记录截图" width="640" height="400" loading="lazy">
+          <span class="work-tag">内幕爆料</span>
+        </div>
+        <div class="work-body">
+          <h3>版本更新前的三周内部测试记录</h3>
+          <p>作者按照时间顺序整理了公开渠道里零散出现的测试信息，并标注了每条信息的来源与可信度评级。</p>
+          <div class="work-foot">
+            <span class="author"><span class="avatar" aria-hidden="true">阿</span>阿墨的档案袋</span>
+            <span class="acts">
+              <button class="act like" aria-label="点赞">♥ <b>128</b></button>
+              <button class="act save" aria-label="收藏">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="work" data-cat="故事" data-title="凌晨四点，服务器里只剩我们两个人">
+        <div class="work-thumb">
+          <img src="https://picsum.photos/seed/rxchigua-w2/640/400" alt="深夜游戏场景中玩家角色并肩站立的画面" width="640" height="400" loading="lazy">
+          <span class="work-tag">玩家故事</span>
+        </div>
+        <div class="work-body">
+          <h3>凌晨四点，服务器里只剩我们两个人</h3>
+          <p>一段关于老友重聚的回忆，作者写下了那个赛季最后一场对局的对话，以及下线前谁也没说出口的那句话。</p>
+          <div class="work-foot">
+            <span class="author"><span class="avatar" aria-hidden="true">夜</span>夜航船长</span>
+            <span class="acts">
+              <button class="act like" aria-label="点赞">♥ <b>206</b></button>
+              <button class="act save" aria-label="收藏">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="work" data-cat="点评" data-title="为什么玩家总在更新公告里读错重点">
+        <div class="work-thumb">
+          <img src="https://picsum.photos/seed/rxchigua-w3/640/400" alt="玩家阅读游戏更新公告并做标注的界面截图" width="640" height="400" loading="lazy">
+          <span class="work-tag">深度点评</span>
+        </div>
+        <div class="work-body">
+          <h3>为什么玩家总在更新公告里读错重点</h3>
+          <p>作者把公告结构拆成三段，逐段分析读者注意力偏移的原因，并给出了一套自己的阅读顺序建议。</p>
+          <div class="work-foot">
+            <span class="author"><span class="avatar" aria-hidden="true">折</span>折线先生</span>
+            <span class="acts">
+              <button class="act like" aria-label="点赞">♥ <b>94</b></button>
+              <button class="act save" aria-label="收藏">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="work" data-cat="爆料" data-title="一封来自社区活动组织者的来信">
+        <div class="work-thumb">
+          <img src="https://picsum.photos/seed/rxchigua-w4/640/400" alt="社区活动组织者写给玩家的活动通知信件" width="640" height="400" loading="lazy">
+          <span class="work-tag">内幕爆料</span>
+        </div>
+        <div class="work-body">
+          <h3>一封来自社区活动组织者的来信</h3>
+          <p>文章披露了民间赛事筹备过程中的真实困难，包括场地协调、时间冲突与规则争议如何一步步解决。</p>
+          <div class="work-foot">
+            <span class="author"><span class="avatar" aria-hidden="true">谷</span>河口水谷</span>
+            <span class="acts">
+              <button class="act like" aria-label="点赞">♥ <b>73</b></button>
+              <button class="act save" aria-label="收藏">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="work" data-cat="故事" data-title="我用了三年才读懂的那张地图">
+        <div class="work-thumb">
+          <img src="https://picsum.photos/seed/rxchigua-w5/640/400" alt="玩家手持手绘游戏地图的照片" width="640" height="400" loading="lazy">
+          <span class="work-tag">玩家故事</span>
+        </div>
+        <div class="work-body">
+          <h3>我用了三年才读懂的那张地图</h3>
+          <p>从新手期的迷路，到后来能闭着眼跑完整个区域，作者用地图作为线索串起了自己的成长记忆。</p>
+          <div class="work-foot">
+            <span class="author"><span class="avatar" aria-hidden="true">南</span>南边来的旅人</span>
+            <span class="acts">
+              <button class="act like" aria-label="点赞">♥ <b>161</b></button>
+              <button class="act save" aria-label="收藏">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="work" data-cat="点评" data-title="把开放世界拆开看，哪些设计真的在服务玩家">
+        <div class="work-thumb">
+          <img src="https://picsum.photos/seed/rxchigua-w6/640/400" alt="俯瞰视角的开放世界游戏城市与道路景观" width="640" height="400" loading="lazy">
+          <span class="work-tag">深度点评</span>
+        </div>
+        <div class="work-body">
+          <h3>把开放世界拆开看，哪些设计真的在服务玩家</h3>
+          <p>作者从任务密度、路网结构与奖励节奏三个角度，讨论了一套开放世界结构为什么会让人愿意待下去。</p>
+          <div class="work-foot">
+            <span class="author"><span class="avatar" aria-hidden="true">木</span>木刻板</span>
+            <span class="acts">
+              <button class="act like" aria-label="点赞">♥ <b>118</b></button>
+              <button class="act save" aria-label="收藏">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-note" id="emptyNote">没有找到相关作品，换个关键词或切换赛道标签试试。</p>
+  </div>
+</section>
+
+<section class="judge" id="judge">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Judging Criteria</div>
+      <h2>评审规则与评分维度</h2>
+      <p>透明、可复现的评分方式，让每一位创作者都知道自己的作品在哪些方面还有提升空间。</p>
+    </div>
+    <div class="judge-grid">
+      <div class="judge-card">
+        <div class="judge-score">30 分</div>
+        <h3>信息真实性</h3>
+        <p>是否交代信息来源、发布时间与获取途径；关键结论是否有可核对的依据，是否存在明显夸大。</p>
+      </div>
+      <div class="judge-card">
+        <div class="judge-score">25 分</div>
+        <h3>叙事完整度</h3>
+        <p>作品是否有清晰的开头、展开与收束，读者能否顺畅理解事件经过与作者本人所处的位置。</p>
+      </div>
+      <div class="judge-card">
+        <div class="judge-score">20 分</div>
+        <h3>观点表达</h3>
+        <p>是否把事实与判断分开陈述，立场是否前后一致，是否存在针对具体个人的不当攻击。</p>
+      </div>
+      <div class="judge-card">
+        <div class="judge-score">15 分</div>
+        <h3>阅读体验</h3>
+        <p>结构、标题与段落划分是否合理，配图说明是否与正文相符，篇幅是否与主题匹配。</p>
+      </div>
+      <div class="judge-card">
+        <div class="judge-score">10 分</div>
+        <h3>社区互动</h3>
+        <p>作品下的讨论是否带来新的信息增量，作者是否对合理质疑作出回应。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news" style="background:#fff">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Season News</div>
+      <h2>赛季动态与创作提示</h2>
+      <p>来自赛事组委会的最新说明，帮助你把握投稿节奏与选题方向。</p>
+    </div>
+    <div class="news-grid">
+      <article class="news">
+        <img src="https://picsum.photos/seed/rxchigua-n1/640/360" alt="赛事组委会发布赛季规则补充说明的公告页面" width="640" height="360" loading="lazy">
+        <div class="news-body">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>本赛季投稿上限调整为每人六篇</h3>
+          <p>为避免优质选题被大量低完成度稿件淹没，组委会决定将单赛季投稿上限由四篇上调至六篇，同时要求每篇之间选题不重复。</p>
+        </div>
+      </article>
+      <article class="news">
+        <img src="https://picsum.photos/seed/rxchigua-n2/640/360" alt="创作者在笔记本上列出的选题清单与时间线" width="640" height="360" loading="lazy">
+        <div class="news-body">
+          <time datetime="2026-12-08">2026 年 12 月 8 日</time>
+          <h3>选题清单模板上线，附三段式写作示例</h3>
+          <p>新上线的模板把一篇爆料型作品拆成「发生了什么」「我如何确认」「我怎么看」三部分，新手可以照着填，不需要从空白页开始。</p>
+        </div>
+      </article>
+      <article class="news">
+        <img src="https://picsum.photos/seed/rxchigua-n3/640/360" alt="评审团线上会议讨论入围作品评分" width="640" height="360" loading="lazy">
+        <div class="news-body">
+          <time datetime="2026-12-15">2026 年 12 月 15 日</time>
+          <h3>评审团新增两名事实核查志愿者</h3>
+          <p>两位志愿者均有长期整理游戏资讯的经验，将负责核对入围作品中的时间线与引述内容，减少因信息误差导致的误判。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">FAQ</div>
+      <h2>常见问题</h2>
+      <p>关于投稿资格、稿件修改与评审结果，这里集中回答最常被问到的问题。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">参加主题大赛需要报名费吗？</button>
+        <div class="faq-a"><p>完全免费。R星吃瓜网主题大赛不向作者收取任何费用，也不接受付费插队评审的安排。若遇到自称可以代为报名的第三方，请谨慎对待。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一篇作品大概需要写多长？</button>
+        <div class="faq-a"><p>建议控制在 1500 到 3000 字之间。我们将重点考察内容是否完整，而不是篇幅。短篇同样可以入围，只要事实交代清楚、结构完整即可；新人试稿赛道不设下限。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">投稿之后还能修改内容吗？</button>
+        <div class="faq-a"><p>可以。在初审开始前，作者可以在个人中心随时修改正文、补充配图与更新信息来源。初审开始后稿件将进入锁定状态，如需更正请通过站内私信联系编辑。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">获奖作品的版权归谁所有？</button>
+        <div class="faq-a"><p>版权归作者本人所有。我们仅获得在站内赛事专题页与首页推荐位展示该作品的权利，如需在站外渠道推荐，会事先征得作者同意。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">提交了涉嫌编造的内容会怎样处理？</button>
+        <div class="faq-a"><p>经核实存在刻意编造、拼接伪造或恶意引导的内容，将取消该赛季全部参赛资格。作者可在结果公示后的七个工作日内提交申诉材料，由复核组重新审阅。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="join">
+      <h2>让你的故事加入 R星吃瓜网主题大赛</h2>
+      <p>本赛季投稿通道已开启。你可以先写一段选题说明，编辑会在三个工作日内回复修改建议；也可以直接提交完整稿件，进入初审队列。</p>
+      <div class="join-actions">
+        <button class="btn btn-primary" id="openSubmit" type="button">进入投稿入口</button>
+        <button class="btn btn-ghost" id="copyLink" type="button" style="border-color:#e2574c;color:#c8463c">复制大赛链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>R星吃瓜网</h3>
+        <p>专注玩家创作与游戏内幕整理的开放社区，长期举办主题大赛，鼓励有据可依的内容表达。我们相信，认真讲述的故事值得被更多人读到。</p>
+      </div>
+      <div>
+        <h3>赛事</h3>
+        <ul>
+          <li><a href="#tracks">创作赛道</a></li>
+          <li><a href="#schedule">赛程安排</a></li>
+          <li><a href="#works">入围作品</a></li>
+          <li><a href="#judge">评审规则</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#news">赛季动态</a></li>
+          <li><a href="#about">关于大赛</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>合作邮箱：contest@rxchigua.com</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+          <li>主办：R星吃瓜网赛事组委会</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 R星吃瓜网 主题大赛组委会 保留所有权利</span>
+      <span>本页面内容由赛事组委会发布，最终解释以站内公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>填写以下信息后即可提交选题，编辑会在三个工作日内给出回复。</p>
+    <form id="submitForm">
+      <label for="fName">笔名</label>
+      <input id="fName" name="name" type="text" placeholder="请输入你的笔名" required>
+      <label for="fTitle">作品标题</label>
+      <input id="fTitle" name="title" type="text" placeholder="例如：版本更新前的三周内部测试记录" required>
+      <label for="fTrack">所属赛道</label>
+      <input id="fTrack" name="track" type="text" placeholder="内幕爆料 / 玩家故事 / 深度点评 / 新人试稿" required>
+      <label for="fDesc">选题说明</label>
+      <textarea id="fDesc" name="desc" placeholder="简单说明选题来源与大致写法…"></textarea>
+      <div style="margin-top:1.1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="btn btn-primary" type="submit" style="padding:.6rem 1.4rem">提交选题</button>
+        <button class="btn btn-ghost" type="button" id="cancelSubmit" style="padding:.6rem 1.4rem;border-color:#d9e0ee;color:#5a6785">再想一想</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var works = document.querySelectorAll('.work');
+  var search = document.getElementById('workSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(work){
+      var cat = work.getAttribute('data-cat');
+      var title = (work.getAttribute('data-title') || '').toLowerCase();
+      var authorText = work.querySelector('.author').textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = !kw || title.indexOf(kw) > -1 || authorText.indexOf(kw) > -1;
+      if(matchCat && matchKw){
+        work.style.display = '';
+        visible++;
+      } else {
+        work.style.display = 'none';
+      }
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('b');
+      var count = parseInt(num.textContent, 10);
+      if(btn.classList.toggle('liked')){
+        num.textContent = count + 1;
+        showToast('已点赞，感谢你的支持');
+      } else {
+        num.textContent = count - 1;
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏夹');
+      } else {
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('大赛链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 投稿弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var submitForm = document.getElementById('submitForm');
+  function openModal(){ backdrop.classList.add('open'); }
+  function closeModal(){ backdrop.classList.remove('open'); }
+
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('cancelSubmit').addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('open')){ closeModal(); }
+  });
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    closeModal();
+    submitForm.reset();
+    showToast('选题已提交，' + (name ? name + '，' : '') + '编辑将在三个工作日内联系你');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
